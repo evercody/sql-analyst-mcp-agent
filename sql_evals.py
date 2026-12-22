@@ -1,3 +1,4 @@
+import sys
 import asyncio
 import time
 from google import genai
@@ -31,7 +32,7 @@ EVAL_CASES = [
 
 async def run_evals():
     server_params = StdioServerParameters(
-        command=r".\venv\Scripts\python.exe",
+        command=sys.executable,
         args=["sql_mcp_server.py"],
     )
 
